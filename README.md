@@ -1,80 +1,80 @@
 <div align="center">
   <h1>Rendu Vérif</h1>
-  <p><strong>Des verdicts de rendu appuyés par des preuves.</strong></p>
-  <p>Deux skills complémentaires pour vérifier un devoir de programmation avant sa remise, sans transformer les inconnues en feu vert.</p>
-  <p><code>Codex</code> &nbsp;·&nbsp; <code>ChatGPT</code> &nbsp;·&nbsp; <code>2 skills</code> &nbsp;·&nbsp; <code>aucun serveur MCP</code></p>
+  <p><strong>Evidence-led reviews before you submit.</strong></p>
+  <p>Two complementary skills for checking programming assignments against requirements, tests, and the exact files being submitted.</p>
+  <p><code>Codex</code> &nbsp;·&nbsp; <code>ChatGPT</code> &nbsp;·&nbsp; <code>2 skills</code> &nbsp;·&nbsp; <code>no MCP server</code></p>
 </div>
 
 ---
 
-## Ce que le plugin vérifie
+## What it checks
 
-Rendu Vérif examine un rendu scolaire ou universitaire à partir des consignes, du barème et des sources réellement accessibles. Il sépare les défauts confirmés, les points conformes et les contrôles qui restent impossibles.
+Rendu Vérif reviews school and university submissions against the instructions, rubric, and sources that are actually available. It separates confirmed defects, verified results, and checks that could not be completed.
 
-| Skill | Utilité |
+| Skill | What it does |
 | --- | --- |
-| **rendu-verif** | Vérification technique d’un projet de programmation : tests, environnements, copies livrées et limites des essais. |
-| **strict-submission-review** | Revue exigeante du rendu contre les critères, les consignes et les sources du cours. |
+| **rendu-verif** | Technical review of a programming project: official tests, independent checks, execution environments, and the identity of the submitted copy. |
+| **strict-submission-review** | A rigorous review of a report, presentation, assignment, or project against its criteria and course sources. |
 
-Le processus suit une règle simple :
+The workflow is simple:
 
 ```text
-consignes + sources + rendu
-          ↓
-critères observables → contrôles → preuves → verdict
+requirements + sources + submission
+               ↓
+observable criteria → checks → evidence → verdict
 ```
 
-Une source de cours obligatoire inaccessible bloque le verdict « prêt à rendre ». Le plugin n’envoie pas de fichiers à un service externe, ne modifie pas le rendu et ne le soumet pas.
+If a required course source cannot be reviewed, the skill blocks a “ready to submit” verdict. The plugin does not send files to an external service, edit the submission, or submit it for you.
 
-## Installation dans Codex
+## Install in Codex
 
-Depuis un terminal où Codex CLI est installé :
+In a terminal with Codex CLI installed:
 
 ```bash
 codex plugin marketplace add Gorark/rendu-verif
 codex plugin add rendu-verif@rendu-verif
 ```
 
-La première commande ajoute ce dépôt comme marketplace. La seconde installe le plugin et ses deux skills. Dans Codex CLI, tu peux aussi ouvrir `/plugins`, choisir la marketplace `rendu-verif`, puis installer le plugin depuis l’interface.
+The first command adds this repository as a marketplace. The second installs the plugin and both skills. In Codex CLI, you can also open `/plugins`, select the `rendu-verif` marketplace, and install the plugin from the browser.
 
-Pour mettre à jour la marketplace :
+To update the marketplace later:
 
 ```bash
 codex plugin marketplace upgrade rendu-verif
 ```
 
-## Installation dans ChatGPT
+## Install in ChatGPT
 
-Le dépôt fournit un catalogue GitHub compatible avec l’import des marketplaces de plugins ChatGPT ([guide officiel](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)). **Cette méthode demande un administrateur de l’espace de travail.**
+This repository includes a GitHub marketplace catalog that ChatGPT workspaces can import ([official guide](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)). **A workspace administrator must perform this setup.**
 
-1. Ouvre **Admin Console → Plugins → Add → Import marketplace**.
-2. Dans **Source**, colle `https://github.com/Gorark/rendu-verif`.
-3. Laisse **Path** vide, puis choisis la branche `main` si le champ apparaît.
-4. Importe la marketplace et vérifie le résultat. Le plugin **Rendu Vérif** apparaîtra ensuite dans le répertoire de l’espace de travail.
-5. Les membres peuvent ouvrir sa fiche et choisir **Install** selon la politique de leur espace.
+1. Open **Admin Console → Plugins → Add → Import marketplace**.
+2. Under **Source**, enter `https://github.com/Gorark/rendu-verif`.
+3. Leave **Path** blank. Select the `main` branch if a branch field is shown.
+4. Import the marketplace and review the result. **Rendu Vérif** will appear in the workspace plugin directory.
+5. Members can open its page and select **Install**, subject to their workspace policy.
 
-Un import GitHub rend le plugin disponible dans le répertoire de l’espace : il ne contourne pas les règles de l’administrateur, le plan, la région ou les politiques d’installation du compte. Les mises à jour de la branche par défaut sont synchronisées quotidiennement par ChatGPT.
+Importing the repository makes the plugin available in the workspace directory. It does not override administrator settings, account eligibility, or installation policy. ChatGPT syncs updates from the default branch daily.
 
-## Ce que ce plugin n’installe pas
+## What this plugin does not install
 
-Rendu Vérif est un **plugin de skills uniquement**. Il n’ajoute pas de serveur MCP, d’outil connecté, de clé API ni d’accès à un dépôt. Les fichiers et services disponibles dépendent des permissions déjà accordées à la conversation et à la plateforme.
+Rendu Vérif is a **skills-only plugin**. It adds no MCP server, connected app, API key, or repository access. The files and services available during a review still depend on the permissions already granted to the conversation and platform.
 
-## Structure du dépôt
+## Repository layout
 
 ```text
-.agents/plugins/marketplace.json   Catalogue importable par Codex et ChatGPT
-.codex-plugin/plugin.json          Manifest du plugin natif
-plugin.json                        Métadonnées de compatibilité
+.agents/plugins/marketplace.json   Marketplace catalog for Codex and ChatGPT
+.codex-plugin/plugin.json          Native plugin manifest
+plugin.json                        Compatibility metadata
 skills/
 ├── rendu-verif/SKILL.md
 └── strict-submission-review/SKILL.md
 ```
 
-## Origine et confidentialité
+## Provenance and privacy
 
-Cette publication est une copie autonome du paquet. Les noms propres liés à l’installation privée ont été remplacés par des formulations génériques; les consignes de vérification ont été conservées. Le dépôt ne contient ni cours, ni rendu d’étudiant, ni historique de conversation, ni journal local.
+This is a standalone copy of the package. Names and details tied to the private installation have been generalized while preserving the review instructions. The repository contains no course materials, student submissions, conversation history, or local logs.
 
-## Licence
+## License
 
-Aucune licence n’est incluse pour le moment. Un dépôt public peut être consulté et cloné, mais cela ne donne pas automatiquement le droit de redistribuer ou de modifier son contenu.
+No license is included yet. A public repository can be viewed and cloned, but that does not automatically grant permission to redistribute or modify its contents.
 
