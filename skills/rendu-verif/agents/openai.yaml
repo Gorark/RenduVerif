@@ -1,0 +1,5 @@
+interface:
+  display_name: "Rendu Verif"
+  short_description: "Vérifie un rendu de code"
+  default_prompt: "Vérifie ce rendu de programmation contre les consignes et le barème joints."
+

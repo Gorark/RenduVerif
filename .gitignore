@@ -1,0 +1,9 @@
+# Local editor, OS, archive, and credential files
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+*.log
+

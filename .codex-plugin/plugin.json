@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "developerName": "Rendu Vérif contributors",
+    "displayName": "Rendu Verif",
+    "longDescription": "Compare un rendu de programmation aux consignes et au barème, vérifie les tests et distingue les preuves manquantes des défauts confirmés.",
+    "shortDescription": "Vérifie un rendu de code",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Vérifie ce rendu de programmation contre les consignes et le barème joints. Distingue les défauts confirmés, les contrôles non faits et les limites."
+  },
+  "name": "rendu-verif",
+  "version": "1.0.2",
+  "description": "Vérification rigoureuse des rendus de programmation et devoirs avant remise.",
+  "author": {
+    "name": "Rendu Vérif contributors"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
+

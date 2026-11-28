@@ -1,0 +1,16 @@
+{
+  "name": "rendu-verif",
+  "interface": {
+    "displayName": "Rendu Vérif"
+  },
+  "plugins": [
+    {
+      "name": "rendu-verif",
+      "source": {
+        "source": "local",
+        "path": "."
+      }
+    }
+  ]
+}
+
