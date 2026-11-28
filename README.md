@@ -5,7 +5,7 @@
   <p><code>Codex</code> &nbsp;·&nbsp; <code>ChatGPT</code> &nbsp;·&nbsp; <code>2 skills</code> &nbsp;·&nbsp; <code>no MCP server</code></p>
 </div>
 
-![Editorial illustration of a programming assignment review workflow](assets/readme/rendu-verif-workflow.png)
+![Editorial illustration of a programming assignment review workflow](assets/readme/rendu-verif-workflow.jpg)
 
 ---
 
