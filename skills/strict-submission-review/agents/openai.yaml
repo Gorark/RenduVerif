@@ -2,4 +2,3 @@ interface:
   display_name: "Strict Submission Review"
   short_description: "Évalue un devoir aux critères"
   default_prompt: "Évalue ce devoir à partir des consignes et du barème joints."
-
