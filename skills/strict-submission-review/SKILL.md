@@ -60,6 +60,14 @@ Avant tout verdict de préparation, confirme l’accès réel et la lecture des 
 
 La transcription n’est dispensée que si l’étudiant a explicitement indiqué qu’il n’y en a pas pour ce cours; consigne cette exception. Ne déduis pas son absence d’un échec de recherche et ne la laisse jamais remplacer les slides ou les consignes écrites. Si une source requise reste absente, inaccessible, illisible ou insuffisamment consultée, affiche dès la première ligne `VERDICT — BLOQUANT : PAS PRÊT À RENDRE` et dis explicitement de ne pas déposer avant le contrôle de la source manquante. Continue les contrôles indépendants et présente leurs résultats comme provisoires; aucune réserve ne doit atténuer le blocage. Une exception pour les slides ou les consignes écrites n’est recevable que si l’étudiant confirme explicitement que la source n’existe pas ou ne s’applique pas à ce rendu.
 
+### Lire les liens réellement dessinés
+
+Dès qu'une réponse affirme un lien dans un diagramme, même pour une question courte, une explication ou une préparation orale :
+
+1. Ouvre la dernière version exacte du visuel pertinent et identifie sa page/version. Zoome la zone utile ; le texte extrait, la transcription et la proximité des blocs ne prouvent pas qu'un trait existe.
+2. Avant de conclure, suis réellement chaque trait pertinent jusqu'à ses deux extrémités. Relève les noms exacts, le type de trait, le sens, le libellé et les cardinalités si elles sont applicables et lisibles. Un croisement, une flèche voisine ou un nœud intermédiaire ne constitue pas un lien direct.
+3. Classe chaque affirmation : **association directe tracée**, **relation indirecte (donne le chemin)**, **lien métier ou comparaison sans trait direct**, ou **non vérifiable**. Affirme une absence seulement après inspection suffisante de la zone ; sinon indique ce qui manque. Contrôle la formulation finale contre ce relevé. Pour une question ciblée, ne relève que les liens nécessaires et ne reproduis pas forcément le tableau dans la réponse.
+
 ## Disséquer le rendu
 
 Construire une liste des exigences à partir de l’énoncé et du barème. Pour chaque exigence, vérifier séparément :

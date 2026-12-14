@@ -34,6 +34,8 @@ Pour un rendu de code, conserve **tous** les contrôles ci-dessous en plus de la
 
 Vérifier dans la consigne les règles de commentaires sans inventer d'interdiction générale d'expliquer l'architecture. Préserver les modifications de l'utilisateur et distinguer défaut fonctionnel, avertissement, non-conformité et conseil facultatif. Une demande de diagnostic seule n'autorise ni réécriture des sources, ni installation système, ni soumission.
 
+Pour une affirmation sur un diagramme, applique avant tout verdict le contrôle « Lire les liens réellement dessinés » de `strict-submission-review`. Ne confonds pas une association suivie à l'écran avec un chemin indirect ou une proximité métier. Une zone illisible ne valide pas un critère obligatoire.
+
 ## Rapport de vérification
 
 Terminer par le verdict issu de `strict-submission-review`, les résultats chiffrés et leur environnement, les défauts avec fichier/ligne, l'identité ou les écarts entre version testée et paquet final, ainsi que les contrôles encore impossibles. Séparer clairement les faits observés des inférences et des conseils. Ne déclarer le paquet prêt que si les critères critiques et l'artefact réellement remis ont été contrôlés.
